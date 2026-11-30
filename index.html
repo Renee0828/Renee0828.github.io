@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yutong Wu | Biostatistics, Psychology &amp; AI</title>
+<meta name="description" content="Yutong Wu is a UNC–Chapel Hill undergraduate studying biostatistics and psychology, with research in behavioral AI, longitudinal prediction, and digital health.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a><header><nav class="wrap" aria-label="Main navigation"><a class="brand" href="index.html" aria-label="Yutong Wu home"><span class="brand-mark" aria-hidden="true"></span>Yutong Wu</a><div class="navlinks">
+<a href="index.html#selected">Research</a><a href="index.html#publications">Publications</a><a href="index.html#about">About</a><a href="index.html#life">Life</a><a class="navcv" href="assets/yutong-wu-cv.pdf" target="_blank" rel="noopener">View CV</a>
+</div></nav></header><main id="main" class="wrap"><section class="hero"><div class="hero-copy">
+<p class="eyebrow">Biostatistics × Psychology</p>
+<h1>Hi, I’m<br><span class="name">Yutong Wu<span class="name-dot">.</span></span>
+</h1>
+<p class="hero-line">I study <em>human behavior</em><br>through data and AI.</p>
+<p class="intro">At UNC–Chapel Hill, I build adaptive learning tools and study how behavioral signals and longitudinal data can help us understand health.</p>
+<div class="actions">
+<a class="btn" href="#selected">Meet my research</a><a class="textlink" href="assets/yutong-wu-cv.pdf" download>Download CV</a>
+</div>
+</div>
+<div class="portrait-composition">
+<div class="portrait-orbit" aria-hidden="true"></div>
+<figure class="portrait"><img src="assets/yutong-wu.jpg" alt="Portrait of Yutong Wu" fetchpriority="high" width="1254" height="1274"><figcaption>UNC–Chapel Hill <span>Biostatistics + Psychology</span></figcaption></figure><a class="question-note" href="#playground"><span class="note-label">A question I’m exploring</span>Can a tutor notice<br>when we’re confused?<span class="note-action">Try the idea below</span></a>
+</div></section><section class="playground" id="playground" aria-labelledby="play-title"><div class="play-copy">
+<p class="eyebrow">Inside the adaptive tutor</p>
+<h2 id="play-title">A small signal.<br> A different response.</h2>
+<p>What might a tutor do when a learner seems confused? Adjust the score to explore a simple intervention policy.</p>
+<a class="textlink" href="tutor.html">Read about the project</a>
+</div>
+<div class="signal-demo">
+<div class="demo-heading">
+<span>Interactive illustration</span><span class="demo-state" id="state">Engaged</span>
+</div>
+<canvas id="signal-trace" aria-hidden="true"></canvas><div class="signal-control">
+<label for="confusion">Illustrative confusion score</label><output id="prob" for="confusion">0.32</output>
+</div>
+<input id="confusion" type="range" min="0" max="100" value="32" aria-describedby="demo-note"><div class="response" aria-live="polite">
+<span class="response-label">Tutoring response</span><p id="support">Continue the lesson without interruption.</p>
+</div>
+<p id="demo-note" class="note">A manually controlled policy illustration. The trace is synthetic; this demo uses no camera or live model.</p>
+</div></section><section class="section" id="publications"><div class="sectiontop">
+<div>
+<p class="eyebrow">On paper</p>
+<h2>Publications &amp; manuscripts</h2>
+</div>
+<p>Research in print, under review, and in progress.</p>
+</div>
+<div class="publication-list">
+<article class="publication"><span class="pubstatus">Submitted · 2026</span><div>
+<h3>Benchmarking performance of long-term prognostic models for dementia risk using the Health and Retirement Study</h3>
+<p>Manuscript submitted to <em>npj Dementia</em>.</p>
+<details class="citation"><summary>Authors &amp; citation</summary><p class="authors">Ying, J., Zheng, L., Zhang, K., Zhang, X., <strong>Wu, Y.</strong>, Wu, J., Yan, M., Yu, Y., Zhang, X., &amp; Chen, C.</p></details>
+</div></article><article class="publication"><span class="pubstatus">In preparation</span><div>
+<h3>Real-time facial behavior prediction with time-series modeling</h3>
+<p>In preparation for submission to <em>IEEE Transactions on Affective Computing</em>.</p>
+<details class="citation"><summary>Authors &amp; citation</summary><p class="authors"><strong>Wu, Y.</strong>, Li, Z., &amp; Tan, X.</p></details>
+</div></article><article class="publication"><span class="pubstatus">Published · 2021</span><div>
+<h3>The study about the emotional state and physical activity of adolescents during the COVID-19 epidemic</h3>
+<p><em>Multimedia Technology and Enhanced Learning</em>, pp. 331–337. Springer.</p>
+<a class="textlink" href="https://doi.org/10.1007/978-3-030-82565-2_27" target="_blank" rel="noopener">Read publication</a><details class="citation"><summary>Authors &amp; citation</summary><p class="authors">Li, R., <strong>Wu, Y.</strong>, Zhanggu, W., Xu, C., Gu, Y., Yao, S., Li, H., et al.</p></details>
+</div></article><article class="publication"><span class="pubstatus">In preparation</span><div>
+<h3>Developing and evaluating an eating disorder risk-assessment approach for patients receiving GLP-1 medications: Study protocol</h3>
+<p>In preparation for submission to <em>Digital Health</em>.</p>
+<details class="citation"><summary>Authors &amp; citation</summary><p class="authors"><strong>Wu, Y.</strong>, &amp; Lampe, E. W.</p></details>
+</div></article>
+</div></section><section class="section" id="selected"><div class="sectiontop">
+<div>
+<p class="eyebrow">Selected research</p>
+<h2>Three projects.<br>Different kinds of signals.</h2>
+</div>
+<p>Explore what I built, how I evaluated it, and the questions behind the work.</p>
+</div>
+<div class="featured">
+<a class="projectcard project-0" href="tutor.html"><div class="cardart tutorart">
+<div class="browser-dots" aria-hidden="true">
+<i></i><i></i><i></i>
+</div>
+<img src="assets/tutor-interface.png" alt="Adaptive tutor research prototype with lesson, learner state, and AI chat"><span class="project-caption">Behavior → prediction → support</span>
+</div>
+<div class="cardbody">
+<span class="tag">Behavioral AI · Adaptive learning</span><h3>When should a tutor help?</h3>
+<p>A real-time prototype connecting facial behavior, confusion prediction, and LLM-generated explanations.</p>
+<div class="cardfoot">
+<span>Independent prototype development</span><span>View project</span>
+</div>
+</div></a><a class="projectcard project-1" href="dementia.html"><div class="cardart dementiaart">
+<p class="visual-title">Looking ahead</p>
+<div class="prediction-line" aria-hidden="true">
+<span class="timeline-node baseline"></span><span class="timeline-node six"></span><span class="timeline-node eight"></span>
+</div>
+<div class="horizon-labels">
+<span>Baseline</span><span>6 years</span><span>8 years</span>
+</div>
+<div class="cohort-count">
+<strong>17,336</strong><span>adults in the HRS cohort</span>
+</div>
+</div>
+<div class="cardbody">
+<span class="tag">Longitudinal data · Machine learning</span><h3>What predicts dementia risk?</h3>
+<p>Benchmarking long-term dementia risk prediction in a cohort of 17,336 adults.</p>
+<div class="cardfoot">
+<span>Research Assistant · Co-author</span><span>View study</span>
+</div>
+</div></a><a class="projectcard project-2" href="mood.html"><div class="cardart moodart">
+<div class="waveform" aria-hidden="true">
+<i style="--bar:18%"></i><i style="--bar:32%"></i><i style="--bar:20%"></i><i style="--bar:52%"></i><i style="--bar:30%"></i><i style="--bar:72%"></i><i style="--bar:94%"></i><i style="--bar:48%"></i><i style="--bar:28%"></i><i style="--bar:62%"></i><i style="--bar:82%"></i><i style="--bar:42%"></i><i style="--bar:23%"></i><i style="--bar:50%"></i><i style="--bar:70%"></i><i style="--bar:38%"></i><i style="--bar:18%"></i><i style="--bar:32%"></i><i style="--bar:58%"></i><i style="--bar:86%"></i><i style="--bar:52%"></i><i style="--bar:34%"></i><i style="--bar:20%"></i>
+</div>
+<div class="signal-source">
+<span>Audio</span><span>Breathing</span><span>On-device ML</span>
+</div>
+<p class="signal-caption">Everyday signals.<br>Real-world questions.</p>
+</div>
+<div class="cardbody">
+<span class="tag">Multimodal sensing · Digital health</span><h3>What can a phone sense?</h3>
+<p>Evaluating audio and breathing-sensing components for a smartphone mood-monitoring app.</p>
+<div class="cardfoot">
+<span>Research Assistant · Dartmouth</span><span>View research</span>
+</div>
+</div></a>
+</div></section><section class="section" id="research"><div class="sectiontop"><div>
+<p class="eyebrow">Research notebook</p>
+<h2>More questions I’m working on.</h2>
+</div></div>
+<div class="filters" role="group" aria-label="Filter research">
+<button class="filter active" data-filter="All" aria-pressed="true">All research</button><button class="filter" data-filter="AI" aria-pressed="false">AI &amp; informatics</button><button class="filter" data-filter="Health" aria-pressed="false">Health &amp; behavior</button><button class="filter" data-filter="Methods" aria-pressed="false">Computational methods</button>
+</div>
+<article class="researchrow" data-category="Health"><span class="year">Jun 2026 – Present</span><div>
+<h3>Safety of recombinant zoster vaccine</h3>
+<p>Research Assistant · Prof. Xianming Tan · UNC</p>
+<details><summary>Research contribution</summary><p>Systematic review and meta-analysis of short-term vaccine safety in adults aged 50+. Double-screened 1,000 records with a second reviewer and supported screening quality control using sequential probability ratio testing.</p></details>
+</div></article><article class="researchrow" data-category="AI"><span class="year">Jan 2026 – Present</span><div>
+<h3>LLM-based clinical text standardization</h3>
+<p>Research Assistant · Prof. Xianming Tan · UNC</p>
+<details><summary>Research contribution</summary><p>Designed a GPT API workflow and prompting strategy to map adverse-event narratives from 65,378 VAERS reports to MedDRA terminology. Contributed to a team DeBERTa benchmark with recall 0.886, F1 0.710, and micro-F1 0.720.</p></details>
+</div></article><article class="researchrow" data-category="Methods"><span class="year">Jan 2026 – Present</span><div>
+<h3>Gut microbial signal and contamination detection</h3>
+<p>Research Assistant · Prof. Can Chen (UNC) &amp; Prof. Shanlin Ke (OSU)</p>
+<details><summary>Research contribution</summary><p>Curated negative-control and SynCom data for 16S and shotgun sequencing. Reproduced early PRISM stages and Squeegee, identifying weak-signal and reference-database limitations.</p></details>
+</div></article><article class="researchrow" data-category="Health"><span class="year">Sep 2025 – Jan 2026</span><div>
+<h3>Infant pupillometry and early autism risk</h3>
+<p>Research Assistant · Dr. Rebecca Grzadzinski · UNC</p>
+<details><summary>Research contribution</summary><p>Supported a study relating infant pupil and eye-tracking responses at 6 months to developmental outcomes at 24 months. Automated visual-stimulus classification, timestamp annotation, and data entry with Python.</p></details>
+</div></article></section><section class="section" id="presentations"><div class="sectiontop"><div>
+<p class="eyebrow">Presentations &amp; awards</p>
+<h2>Out of the notebook.</h2>
+</div></div>
+<div class="presentation-grid">
+<article><span class="pubstatus">November 2026 · Oral presentation</span><h3>A Real-Time Learner-Aware Adaptive Tutoring Prototype Using Facial Behavior and Large Language Models</h3>
+<p>Regional Mathematics and Statistics Conference · UNC Greensboro</p>
+<p class="recognition">Conference and travel funding recipient</p></article><article><span class="pubstatus">August 2026 · Poster presentation</span><h3>A Real-Time Learner-Aware Adaptive Tutoring Prototype Using Facial Behavior and Large Language Models</h3>
+<p>UNC Biostatistics Undergraduate Summer Internship Symposium · Chapel Hill</p>
+<p class="recognition">Second Place, Poster Award</p>
+<a class="textlink" href="assets/tutor-poster.pdf" target="_blank" rel="noopener">View poster</a></article>
+</div></section><section class="section" id="about"><div class="aboutgrid">
+<div>
+<p class="eyebrow">The person behind the projects</p>
+<h2 class="about-title">A little about me.</h2>
+<p>University of North Carolina<br>at Chapel Hill</p>
+<p class="education">B.S.P.H. in Biostatistics<br>B.A. in Psychology<br>Minor in Mathematics</p>
+<p class="muted">Expected graduation · May 2027<br>GPA · 3.89 / 4.00<br>Dean’s List · all 6 semesters to date</p>
+</div>
+<div>
+<p>My work spans predictive modeling, behavioral measurement, and digital health. I lead an adaptive AI tutoring project at UNC and contribute to research on dementia risk, clinical text standardization, and smartphone sensing.</p>
+<p>I’m interested in how statistical and computational methods can make complex health and behavioral data useful in everyday settings.</p>
+<h3 class="small-heading">Methods &amp; tools</h3>
+<dl class="skills">
+<div>
+<dt>Programming</dt>
+<dd>Python, R, SAS, SQL, JavaScript, SPSS</dd>
+</div>
+<div>
+<dt>Statistical &amp; ML methods</dt>
+<dd>Longitudinal risk prediction, model benchmarking, regression, tree-based models, systematic review and meta-analysis, SPRT</dd>
+</div>
+<div>
+<dt>AI &amp; health data</dt>
+<dd>LLM workflows, Wav2Vec2, LibreFace, SMART on FHIR, MedDRA, VAERS, HRS</dd>
+</div>
+</dl>
+<details class="coursework"><summary>Relevant coursework</summary><p>Real Analysis; Linear Algebra; Multivariate Calculus; Single-Variable Calculus; Discrete Mathematics; Probability and Statistical Inference; Experimental Analysis; Statistical Computing and Data Management; Machine Learning; Data Science.</p></details>
+</div>
+</div></section><section class="section life-section" id="life" aria-labelledby="life-title"><div class="sectiontop">
+<div>
+<p class="eyebrow">Beyond research</p>
+<h2 id="life-title">Music, movement,<br>and a sketchbook.</h2>
+</div>
+<p>Outside research, I make music with my band, practice Chinese dance, and draw. Here are a few glimpses of that part of my life.</p>
+</div>
+<div class="life-grid">
+<figure class="life-photo life-landscape"><button type="button" data-album="music" aria-label="Open Making music album"><img loading="lazy" decoding="async" src="assets/life/band-on-stage.jpg" alt="Band on stage with a vocalist, guitars, drums, and keyboard."></button><figcaption><div class="life-caption-top">
+<strong>Making music</strong><span class="album-count">1 photo</span>
+</div>
+<span class="life-caption">A moment on stage with my band.</span></figcaption></figure><figure class="life-photo life-landscape"><button type="button" data-album="dance" aria-label="Open Chinese dance album"><img loading="lazy" decoding="async" src="assets/life/dance-white.jpg" alt="Chinese dance troupe performing in white and blue costumes."></button><figcaption><div class="life-caption-top">
+<strong>Chinese dance</strong><span class="album-count">4 photos</span>
+</div>
+<span class="life-caption">On stage and with the troupe.</span></figcaption></figure><figure class="life-photo life-art"><button type="button" data-album="drawing" aria-label="Open From my sketchbook album"><img loading="lazy" decoding="async" src="assets/life/dog-drawing.jpg" alt="Yutong’s illustration of a golden dog running, signed Lucky."></button><figcaption><div class="life-caption-top">
+<strong>From my sketchbook</strong><span class="album-count">1 photo</span>
+</div>
+<span class="life-caption">A dog drawing by me.</span></figcaption></figure><figure class="life-photo life-portrait"><button type="button" data-album="everyday" aria-label="Open Everyday moments album"><img loading="lazy" decoding="async" src="assets/life/everyday.jpg" alt="A casual portrait beside a wooden building."></button><figcaption><div class="life-caption-top">
+<strong>Everyday moments</strong><span class="album-count">2 photos</span>
+</div>
+<span class="life-caption">A little life between projects.</span></figcaption></figure>
+</div>
+<p class="life-hint">Choose an album to look inside.</p></section><section class="section"><div class="sectiontop"><div>
+<p class="eyebrow">Additional experience</p>
+<h2>Where research meets practice.</h2>
+</div></div>
+<div class="presentation-grid">
+<article><span class="pubstatus">Jan – May 2026 · CHIP 741</span><h3>Clinical decision support using SMART on FHIR</h3>
+<p>Course project · Prof. Jonathon Tweedy · Team of two</p>
+<p>Co-developed an application for EHR retrieval, visualization, and clinical risk assessment, incorporating cosine-similarity patient matching and interactive cohort dashboards.</p></article><article><span class="pubstatus">Aug – Dec 2025 · Trainee</span><h3>Carolina Institute for Developmental Disabilities</h3>
+<p>Chapel Hill · 10 hours per week</p>
+<p>Gathered developmental and behavioral histories through caregiver interviews; assisted with ADOS modules, cognitive testing, and structured behavioral observations in autism assessments.</p></article>
+</div></section><section class="contact"><div>
+<p class="eyebrow">Let’s talk</p>
+<h2>Have a question in mind?</h2>
+<p>Research, collaboration, and graduate study.</p>
+</div>
+<a href="mailto:wuyutong@unc.edu">wuyutong@unc.edu</a></section></main><footer><div class="wrap footflex">
+<span>© 2026 Yutong Wu</span><span>Biostatistics · Psychology · Digital health</span><a href="assets/yutong-wu-cv.pdf" download>Download CV</a>
+</div></footer><dialog class="photo-dialog" id="photo-dialog" aria-labelledby="dialog-photo-title"><div class="photo-dialog-top">
+<h2 id="dialog-photo-title">Photo journal</h2>
+<button type="button" id="close-photo" autofocus>Close</button>
+</div>
+<figure><img id="dialog-photo" alt=""><figcaption id="dialog-photo-caption" aria-live="polite"></figcaption></figure><div class="photo-controls">
+<button type="button" id="previous-photo">Previous</button><span class="photo-position" id="photo-position" aria-live="polite"></span><button type="button" id="next-photo">Next</button>
+</div></dialog><script type="application/json" id="life-albums">{"music": {"title": "Making music", "photos": [{"file": "band-on-stage.jpg", "alt": "Band on stage with a vocalist, guitars, drums, and keyboard.", "caption": "A moment on stage with my band."}]}, "dance": {"title": "Chinese dance", "photos": [{"file": "dance-white.jpg", "alt": "Chinese dance troupe performing in white and blue costumes.", "caption": "Performing with the dance troupe."}, {"file": "dance-green.jpg", "alt": "Dancers performing together in green costumes with long white sleeves.", "caption": "Chinese dance on stage."}, {"file": "dance-outdoors.jpg", "alt": "An outdoor dance portrait in a red and gold costume with flowing sleeves.", "caption": "An outdoor moment in dance costume."}, {"file": "dance-trio.jpg", "alt": "Three dancers posing together in blue costumes and hats.", "caption": "A moment with fellow dancers."}]}, "drawing": {"title": "From my sketchbook", "photos": [{"file": "dog-drawing.jpg", "alt": "Yutong’s illustration of a golden dog running, signed Lucky.", "caption": "A dog drawing by me."}]}, "everyday": {"title": "Everyday moments", "photos": [{"file": "everyday.jpg", "alt": "A casual portrait beside a wooden building.", "caption": "A little glimpse of life outside research."}, {"file": "evening.jpg", "alt": "An evening portrait by a railing, with a blue sky and trees.", "caption": "An evening, away from the notebook."}]}}</script><script src="site.js"></script>
+</body>
+</html>
