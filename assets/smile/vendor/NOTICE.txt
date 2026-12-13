@@ -1,0 +1,19 @@
+face-api.js 0.22.2 
+Copyright (c) 2018 Vincent Mühler
+MIT License (see LICENSE).
+https://registry.npmjs.org/face-api.js/-/face-api.js-0.22.2.tgz
+
+The Tiny Face Detector and Face Expression model weights and manifests are
+unaltered assets from the same MIT-licensed upstream repository:
+https://github.com/justadudewhohacks/face-api.js/tree/a86f011d72124e5fb93e59d5c4ab98f699dd5c9c/weights
+
+The bundled JavaScript distribution also includes:
+* TensorFlow.js Core 1.7.0, Copyright 2020 Google LLC. All Rights Reserved.
+* TypeScript helpers, Copyright (c) Microsoft Corporation. All rights reserved.
+Both are licensed under Apache License 2.0 (see Apache-2.0.txt).
+
+For the TypeScript helpers:
+THIS CODE IS PROVIDED ON AN *AS IS* BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY
+KIND, EITHER EXPRESS OR IMPLIED, INCLUDING WITHOUT LIMITATION ANY IMPLIED
+WARRANTIES OR CONDITIONS OF TITLE, FITNESS FOR A PARTICULAR PURPOSE,
+MERCHANTABLITY OR NON-INFRINGEMENT.
