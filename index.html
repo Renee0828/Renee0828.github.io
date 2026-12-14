@@ -6,8 +6,59 @@
 <title>Yutong Wu | Biostatistics, Psychology &amp; AI</title>
 <meta name="description" content="Yutong Wu is a UNC–Chapel Hill undergraduate studying biostatistics and psychology, with research in behavioral AI, longitudinal prediction, and digital health.">
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="assets/smile/welcome.css?v=2">
 </head>
 <body>
+<dialog id="welcome" aria-labelledby="welcome-heading" aria-describedby="welcome-message">
+  <div class="welcome-space">
+    <canvas id="petals" aria-hidden="true"></canvas>
+    <div class="welcome-top">
+      <span class="brand"><span class="brand-mark" aria-hidden="true"></span>Yutong Wu</span>
+      <a href="assets/yutong-wu-cv.pdf" target="_blank" rel="noopener">View CV</a>
+    </div>
+    <div class="welcome-main">
+      <div class="bloom" aria-hidden="true">
+        <svg class="sun" viewBox="0 0 240 240" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <path id="ray" d="M106 77C91 37 100 10 119 10S150 33 135 77Z"/>
+            <g id="four"><use href="#ray"/><use href="#ray" transform="rotate(90 120 120)"/><use href="#ray" transform="rotate(180 120 120)"/><use href="#ray" transform="rotate(270 120 120)"/></g>
+            <radialGradient id="sunshine" cx=".35" cy=".27" r=".8"><stop stop-color="#ffec8d"/><stop offset="1" stop-color="#ffbf50"/></radialGradient>
+            <linearGradient id="lavender" x1="0" y1="0" x2=".88" y2="1"><stop stop-color="#9271f2"/><stop offset="1" stop-color="#623dd5"/></linearGradient>
+          </defs>
+          <g class="rays" fill="url(#lavender)"><use href="#four"/><use href="#four" transform="rotate(22.5 120 120)"/><use href="#four" transform="rotate(45 120 120)"/><use href="#four" transform="rotate(67.5 120 120)"/></g>
+          <circle cx="120" cy="120" r="69" fill="#5031b0"/>
+          <circle cx="120" cy="120" r="64" fill="url(#sunshine)"/>
+          <g class="face-ink" transform="rotate(-9 120 120)">
+            <g fill="#ff8759"><ellipse cx="82" cy="130" rx="12" ry="7"/><ellipse cx="158" cy="130" rx="12" ry="7"/></g>
+            <g class="eyes" fill="#282338"><ellipse cx="98" cy="108" rx="6" ry="11"/><ellipse cx="142" cy="108" rx="6" ry="11"/></g>
+            <path class="squint" d="M88 111q9-15 19 0m25 0q9-15 19 0" fill="none" stroke="#282338" stroke-linecap="round" stroke-width="5"/>
+            <path class="grin" d="M94 134Q120 164 146 134" fill="none" stroke="#282338" stroke-linecap="round" stroke-width="6"/>
+          </g>
+          <path fill="#ff9268" d="M18 26Q35 26 36 5Q39 26 55 26Q39 27 36 47Q35 27 18 26Z"/>
+          <path fill="#7141ce" d="M199 187Q216 187 218 165Q220 187 237 187Q219 189 218 209Q216 188 199 187Z"/>
+          <circle cx="204" cy="25" r="5" fill="#faba46"/>
+        </svg>
+        <video id="self-view" muted playsinline hidden></video>
+        <svg class="feedback" viewBox="0 0 240 240" hidden>
+          <circle cx="120" cy="120" r="67" stroke="white" stroke-width="7" fill="none"/>
+          <circle id="smile-progress" pathLength="100" cx="120" cy="120" r="67" transform="rotate(-90 120 120)" stroke="#faba46" stroke-linecap="round" stroke-width="7" fill="none" stroke-dasharray="100" stroke-dashoffset="100"/>
+        </svg>
+      </div>
+      <h2 id="welcome-heading"><em>Smile</em> to enter<span>.</span></h2>
+      <p id="welcome-message" role="status">Hi, I’m Yutong. I’m glad you’re here!</p>
+      <form method="dialog" class="welcome-controls">
+        <button id="camera-button" type="button" aria-describedby="local-note">
+          <svg class="camera-icon" aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="1.8"><path d="M3.8 6.8h3.1L8.7 4h6.6l1.8 2.8h3.1q1.8 0 1.8 1.9v9.6q0 1.8-1.8 1.8H3.8q-1.8 0-1.8-1.8V8.7q0-1.9 1.8-1.9Z"/><circle cx="12" cy="13" r="4"/></svg>
+          <span>Enable camera</span>
+        </button>
+        <button class="direct" type="submit" autofocus>Enter without camera</button>
+      </form>
+      <p id="local-note"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><rect x="5" y="10" width="14" height="11" rx="3"/><path d="M8 10V7a4 4 0 0 1 8 0v3m-4 4v3"/></svg><span>Video stays on your device and is never saved.</span></p>
+    </div>
+  </div>
+</dialog>
+<script src="assets/smile/welcome.js?v=2"></script>
+
 <a class="skip" href="#main">Skip to content</a><header><nav class="wrap" aria-label="Main navigation"><a class="brand" href="index.html" aria-label="Yutong Wu home"><span class="brand-mark" aria-hidden="true"></span>Yutong Wu</a><div class="navlinks">
 <a href="index.html#selected">Research</a><a href="index.html#publications">Publications</a><a href="index.html#about">About</a><a href="index.html#life">Life</a><a class="navcv" href="assets/yutong-wu-cv.pdf" target="_blank" rel="noopener">View CV</a>
 </div></nav></header><main id="main" class="wrap"><section class="hero"><div class="hero-copy">
@@ -219,7 +270,7 @@
 <p>Research, collaboration, and graduate study.</p>
 </div>
 <a href="mailto:wuyutong@unc.edu">wuyutong@unc.edu</a></section></main><footer><div class="wrap footflex">
-<span>© 2026 Yutong Wu</span><span>Biostatistics · Psychology · Digital health</span><a href="assets/yutong-wu-cv.pdf" download>Download CV</a>
+<span>© 2026 Yutong Wu</span><button type="button" id="replay-welcome" hidden>Replay welcome</button><span>Biostatistics · Psychology · Digital health</span><a href="assets/yutong-wu-cv.pdf" download>Download CV</a>
 </div></footer><dialog class="photo-dialog" id="photo-dialog" aria-labelledby="dialog-photo-title"><div class="photo-dialog-top">
 <h2 id="dialog-photo-title">Photo journal</h2>
 <button type="button" id="close-photo" autofocus>Close</button>
